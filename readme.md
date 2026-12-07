@@ -5,6 +5,13 @@ Exactly like [SerenityOS](https://github.com/SerenityOS/serenity) this project d
 
 I started doing some coding videos on Youtube. Go and check it out if you want [sysheap channel](http://www.youtube.com/@sysheap)
 
+## AI
+This repository on github shows signs of the usage of coding agents. This was an experiment by me. However, I removed the whole history back to the point where it was fully written by me.
+The reason is, that using coding agents, takes all the fun of such hobby projects. Even though I realized crazy things with them, there was no joy. No learning. Don't get me wrong,
+I'm not against coding agents. I guess they are part of the future of software development. But I realized that I don't want to use them for hobby projects.
+
+Every commit in this repo is therefore written by myself without any support of an coding agent.
+
 ## Status
 
 Implemented
