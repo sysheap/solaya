@@ -6,7 +6,7 @@ authors.workspace = true
 version.workspace = true
 
 [build-dependencies]
-bindgen = "0.72"
+bindgen = "0.73"
 
 [lib]
 test = false
